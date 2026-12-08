@@ -1,6 +1,6 @@
 # Laurence Wilse-Samson
 
-Economist in New York. Associate Director at Oxford Economics; adjunct at NYU Wagner and Columbia SIPA; Senior Research Fellow at the University of Johannesburg's Centre for Competition, Regulation and Economic Development. PhD, Columbia.
+Economist in New York. At Oxford Economics, where I am Associate Director, I lead teams of economists working on labor regulation, platform economics and technology adoption. I teach graduate courses on public economics, labor policy and technology governance at NYU Wagner and Columbia SIPA, and I am a Senior Research Fellow at the University of Johannesburg's Centre for Competition, Regulation and Economic Development. The common thread is how workers, firms and governments adjust when technology or policy changes the rules. PhD, Columbia.
 
 My research is on how labor markets absorb technological change, on the measurement and effectiveness of industrial policy, and on economic history, with a long-standing interest in South Africa, where I'm from. Papers, teaching, textbooks and tools are at **[lwilsesamson.com](https://lwilsesamson.com)**.
 
